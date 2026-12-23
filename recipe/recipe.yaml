@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: openai
-  version: "3.75.0"
+  version: "3.76.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/openai/openai-python/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 812ffc994f05b57084db9ec7298a6c98a1d24acfedf3733456c1727861c9a3b4
+  sha256: b08ab3f07f74accf9dcf770bc8f9a7bb9bce614ac0fa0eddcde08ed4ba3265a5
 
 build:
   number: 0
